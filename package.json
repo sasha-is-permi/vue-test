@@ -1,0 +1,22 @@
+{
+  "name": "vue-tree-store",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "test": "vitest"
+  },
+  "dependencies": {
+    "ag-grid-community": "^31.2.0",
+    "ag-grid-enterprise": "^31.2.0",
+    "ag-grid-vue3": "^31.2.0",
+    "vue": "^3.4.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.0",
+    "jsdom": "^26.1.0",
+    "typescript": "^5.3.3",
+    "vite": "^5.0.8",
+    "vitest": "^0.34.6"
+  }
+}
